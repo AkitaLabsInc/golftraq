@@ -14,7 +14,7 @@
 These screenshots use simulated tracking data.
 
 - [Operations Wallboard](https://akitalabsinc.github.io/golftraq/assets/operations-wallboard.webp): Course map, pace metrics and priority alerts.
-- [Live Course Map](https://akitalabsinc.github.io/golftraq/assets/live-course-map.webp): Simulated cart and fixed gateway markers.
+- [Live Course Map](https://akitalabsinc.github.io/golftraq/assets/live-course-map.webp): Don Valley Golf Course fairways and greens, with simulated carts, a walking group and a fixed gateway.
 - [Cart Alerts](https://akitalabsinc.github.io/golftraq/assets/cart-alert.webp): Pace reminder for a compatible tracking device.
 
 ## Contact

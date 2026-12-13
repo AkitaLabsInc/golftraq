@@ -1,0 +1,24 @@
+# GolfTraQ
+
+> GolfTraQ is browser-based golf course operations software for monitoring pace of play, tracking carts and walking groups over GPS, and coordinating marshal dispatch.
+
+## Product information
+
+- [GolfTraQ homepage](https://akitalabsinc.github.io/golftraq/): Overview for golf course operators, starters, pro shop staff and marshals.
+- [Capabilities](https://akitalabsinc.github.io/golftraq/#capabilities): Live course mapping, pace checkpoints, delay prioritization and the marshal dispatch workflow.
+- [Deployment](https://akitalabsinc.github.io/golftraq/#deployment): Course computer or hosted deployment, with connected tracking devices for carts, walking groups and equipment.
+- [Frequently asked questions](https://akitalabsinc.github.io/golftraq/#faq): Tracker requirements, on-site deployment and optional AI guidance.
+
+## Product screenshots
+
+These screenshots use simulated tracking data.
+
+- [Operations Wallboard](https://akitalabsinc.github.io/golftraq/assets/operations-wallboard.webp): Course map, pace metrics and priority alerts.
+- [Live Course Map](https://akitalabsinc.github.io/golftraq/assets/live-course-map.webp): Simulated cart and fixed gateway markers.
+- [Cart Alerts](https://akitalabsinc.github.io/golftraq/assets/cart-alert.webp): Pace reminder for a compatible tracking device.
+
+## Contact
+
+- [Request a GolfTraQ demo](https://akitalabsinc.github.io/golftraq/#contact)
+- [Akita Labs Inc.](https://akitalabs.ca/), 4551 Zimmerman Ave, Niagara Falls, Ontario, Canada
+- [info@akitalabs.ca](mailto:info@akitalabs.ca)
